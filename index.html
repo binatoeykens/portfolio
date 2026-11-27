@@ -5,6 +5,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Tina Boeykens · Visual Storyteller</title>
   <meta name="description" content="Portfolio of Tina Boeykens, visual storyteller: data visualisation, infographics, interactive and digital work.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <!-- how the link looks when shared (LinkedIn, WhatsApp, …) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Tina Boeykens · Visual Storyteller">
+  <meta property="og:description" content="I turn complex topics into compelling stories: data visualisation, infographics, interactive and digital work.">
+  <meta property="og:url" content="https://binatoeykens.github.io/portfolio/">
+  <meta property="og:image" content="https://binatoeykens.github.io/portfolio/assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Tina Boeykens, visual storyteller, with her illustrated portrait">
+  <meta name="twitter:card" content="summary_large_image">
 
   <!-- Fonts: Abril Fatface for headings, Montserrat for body text -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -12,6 +24,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="style.css">
+  <script src="motion.js" defer></script>
 </head>
 <body>
 
@@ -24,10 +37,43 @@
       <h1>Tina<br>Boeykens</h1>
       <p class="hero-lead">I turn complex topics<br>into compelling stories.</p>
       <!-- <p class="hero-lead">With words<br>and visuals</p> -->
-      <a class="button" href="mailto:tinaboeykens@yahoo.com">Email me</a>
+      <div class="hero-actions">
+        <a class="button" href="#interactive">See my work</a>
+        <a class="button" href="mailto:tinaboeykens@yahoo.com">Email me</a>
+      </div>
     </div>
-    <div class="hero-image"><div class="hero-blob"><img src="assets/portfolio-tina.jpg" alt="Portrait of Tina Boeykens"></div></div>
+    <div class="hero-image"><div class="hero-blob"><img src="assets/portfolio-tina.jpg" alt="Illustrated portrait of Tina Boeykens, smiling, in a striped sweater"></div></div>
   </header>
+
+  <!-- =========================================================
+       NAVIGATION BAND
+       desktop: one row that sticks to the top once you scroll past it
+       mobile:  the links stacked under the intro; once you scroll past them,
+                a slim bar with the current section and a menu button slides in
+       ========================================================= -->
+  <nav class="site-nav" aria-label="Sections">
+    <ul>
+      <li><a href="#interactive">Interactive &amp; Digital</a></li>
+      <li><a href="#branding">Branding &amp; Print</a></li>
+      <li><a href="#social">Social &amp; Video</a></li>
+      <li><a href="#dataviz">Dataviz &amp; Infographics</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- mobile only: slim bar at the top + full-screen menu (the links are copied in by the script) -->
+  <div class="mobile-bar">
+    <span class="mobile-bar-current">Tina Boeykens</span>
+    <button class="mobile-bar-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu">
+      <span class="hamburger" aria-hidden="true"></span>
+      Menu
+    </button>
+  </div>
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <button class="mobile-menu-close" type="button" aria-label="Close menu">&#215;</button>
+    <nav aria-label="Sections menu"></nav>
+  </div>
 
   <main>
 
@@ -42,7 +88,7 @@
         <div class="carousel">
           <div class="cards">
           <a class="card" href="projecten/gemeente.html">
-            <div class="card-image"><img src="assets/gemeente.webp" alt="Three hundred dynamic municipality profiles generated from a single template."></div>
+            <div class="card-image"><img src="assets/gemeente.webp" alt=""></div>
             <div class="card-body">
               <span class="card-number">01</span>
               <div class="card-text">
@@ -53,7 +99,7 @@
             </div>
           </a>
           <a class="card" href="projecten/aanslagen-brussel.html">
-            <div class="card-image"><video src="assets/aanslagen.mp4" autoplay muted loop playsinline aria-label="A multimedia reconstruction of 22 March 2016 with CCTV footage, audio and scrollytelling."></video></div>
+            <div class="card-image"><video src="assets/aanslagen.mp4" autoplay muted loop playsinline aria-hidden="true"></video></div>
             <div class="card-body">
               <span class="card-number">02</span>
               <div class="card-text">
@@ -64,7 +110,7 @@
             </div>
           </a>
           <a class="card" href="projecten/megastallen.html">
-            <div class="card-image"><img src="assets/veestallen.webp" alt="A scrollytelling investigation into the rise of mega-farms in Flanders."></div>
+            <div class="card-image"><img src="assets/veestallen.webp" alt=""></div>
             <div class="card-body">
               <span class="card-number">03</span>
               <div class="card-text">
@@ -75,7 +121,7 @@
             </div>
           </a>
           <a class="card" href="projecten/links-rechts.html">
-            <div class="card-image"><img src="assets/links.webp" alt="An interactive ideology test that places readers among the parties and 4,000 voters."></div>
+            <div class="card-image"><img src="assets/links.webp" alt=""></div>
             <div class="card-body">
               <span class="card-number">04</span>
               <div class="card-text">
@@ -86,7 +132,7 @@
             </div>
           </a>
           <a class="card" href="projecten/zomer-van-extremen.html">
-            <div class="card-image"><img src="assets/zomer.webp" alt="A chronological photo story of the extreme-weather summer of 2023: wildfires, heatwaves, storms and floods."></div>
+            <div class="card-image"><img src="assets/zomer.webp" alt=""></div>
             <div class="card-body">
               <span class="card-number">05</span>
               <div class="card-text">
@@ -97,7 +143,7 @@
             </div>
           </a>
           <a class="card" href="projecten/oekraine.html">
-            <div class="card-image"><img src="assets/oekr.webp" alt="A multimedia longread with an animated frontline map and sequential video footage."></div>
+            <div class="card-image"><img src="assets/oekr.webp" alt=""></div>
             <div class="card-body">
               <span class="card-number">06</span>
               <div class="card-text">
@@ -125,7 +171,7 @@
         <div class="carousel">
           <div class="cards">
           <a class="card" href="projecten/styleguide.html">
-            <div class="card-image"><img src="assets/cover-styleguide.webp" alt="A single visual language for the infographics team, from colour palette to map style."></div>
+            <div class="card-image"><img src="assets/cover-styleguide.webp" alt=""></div>
             <div class="card-body">
               <span class="card-number">01</span>
               <div class="card-text">
@@ -136,7 +182,7 @@
             </div>
           </a>
           <a class="card" href="projecten/branding-scoop.html">
-            <div class="card-image"><img src="assets/cover-brand.jpg" alt="Graphic material in SCOOP's house style: vision posters, calendars, presentation slides."></div>
+            <div class="card-image"><img src="assets/cover-brand.jpg" alt=""></div>
             <div class="card-body">
               <span class="card-number">02</span>
               <div class="card-text">
@@ -147,7 +193,7 @@
             </div>
           </a>
           <a class="card" href="projecten/scoop-scholen.html">
-            <div class="card-image"><img src="assets/cover-spectrum.jpg" alt="Vision posters and other graphic materials for Spectrum, Kaleido and De Vleugel."></div>
+            <div class="card-image"><img src="assets/cover-spectrum.jpg" alt=""></div>
             <div class="card-body">
               <span class="card-number">03</span>
               <div class="card-text">
@@ -158,7 +204,7 @@
             </div>
           </a>
           <a class="card" href="projecten/curieuzeneuzen.html">
-            <div class="card-image"><img src="assets/cover-curieuzeneuzen.webp" alt="An award-winning citizen-science project: 20,000 Flemish residents measured the air quality in their street."></div>
+            <div class="card-image"><img src="assets/cover-curieuzeneuzen.webp" alt=""></div>
             <div class="card-body">
               <span class="card-number">04</span>
               <div class="card-text">
@@ -187,7 +233,7 @@
           <div class="cards">
           <!-- Video cards: href = the video, opens in the pop-up below -->
           <a class="card card-video" href="assets/rwilliams.mp4">
-            <div class="card-image"><img src="assets/cover-williams.webp" alt="A test post about the new Robbie Williams biopic"></div>
+            <div class="card-image"><img src="assets/cover-williams.webp" alt=""></div>
             <div class="card-body">
               <span class="card-number">01</span>
               <div class="card-text">
@@ -222,7 +268,7 @@
           </a>
           <!-- Instagram reel: data-embed is shown in the pop-up, href is the fallback -->
           <a class="card card-video" href="https://www.instagram.com/reel/DYOun3-yedt/" data-embed="https://www.instagram.com/reel/DYOun3-yedt/embed/">
-            <div class="card-image"><img src="assets/cover-infra.jpg" alt="Job ad infrastructure SCOOP"></div>
+            <div class="card-image"><img src="assets/cover-infra.jpg" alt=""></div>
             <div class="card-body">
               <span class="card-number">04</span>
               <div class="card-text">
@@ -233,7 +279,7 @@
             </div>
           </a>
           <a class="card card-video" href="https://www.instagram.com/reel/DX_tTX2NScG/" data-embed="https://www.instagram.com/reel/DX_tTX2NScG/embed/">
-            <div class="card-image"><img src="assets/cover-paul.jpg" alt="Paul's retirement, SCOOP"></div>
+            <div class="card-image"><img src="assets/cover-paul.jpg" alt=""></div>
             <div class="card-body">
               <span class="card-number">05</span>
               <div class="card-text">
@@ -295,7 +341,7 @@
           <div class="cards">
           <!-- Copy one <a class="card"> block per project -->
           <a class="card" href="projecten/race-om-de-planeet.html">
-            <div class="card-image"><video src="assets/cover-planeet.mp4" autoplay muted loop playsinline aria-label="A data-driven climate story with 3D globes and interactive charts."></video></div>
+            <div class="card-image"><video src="assets/cover-planeet.mp4" autoplay muted loop playsinline aria-hidden="true"></video></div>
             <div class="card-body">
               <span class="card-number">01</span>
               <div class="card-text">
@@ -306,7 +352,7 @@
             </div>
           </a>
           <a class="card" href="projecten/inflatiecalculator.html">
-            <div class="card-image"><img src="assets/cover-inflatie.jpg" alt="Calculate your personal inflation and compare it with the average Belgian."></div>
+            <div class="card-image"><img src="assets/cover-inflatie.jpg" alt=""></div>
             <div class="card-body">
               <span class="card-number">02</span>
               <div class="card-text">
@@ -317,7 +363,7 @@
             </div>
           </a>
           <a class="card" href="projecten/news-shifts.html">
-            <div class="card-image"><img src="assets/cover-dailies.png" alt="A few examples of charts that came up regularly."></div>
+            <div class="card-image"><img src="assets/cover-dailies.png" alt=""></div>
             <div class="card-body">
               <span class="card-number">03</span>
               <div class="card-text">
@@ -328,7 +374,7 @@
             </div>
           </a>
           <a class="card" href="projecten/vesder.html">
-            <div class="card-image"><img src="assets/vesder.webp" alt="Scrollytelling with flood maps that hold the official risk up against the real disaster of July 2021."></div>
+            <div class="card-image"><img src="assets/vesder.webp" alt=""></div>
             <div class="card-body">
               <span class="card-number">04</span>
               <div class="card-text">
@@ -385,7 +431,7 @@
           </div>
         </div>
 
-        <img class="portrait" src="assets/portfolio-laptop.jpg" alt="Laptop on a desk">
+        <img class="portrait" src="assets/portfolio-laptop.jpg" alt="Illustration of a desk with a laptop, sketchbook, pencils and design books">
       </div>
     </section>
 
@@ -413,6 +459,183 @@
   <footer class="footer">
     <p>© 2026 Tina Boeykens</p>
   </footer>
+
+  <!-- Navigation band:
+       1. a lava-lamp blob that follows the mouse (desktop) or shows on the tapped link (mobile);
+          inside the blob a copy of the links in terracotta, so the blob works like a mask
+       2. highlights the section you're currently looking at -->
+  <script>
+    (() => {
+      const nav = document.querySelector('.site-nav');
+      const list = nav.querySelector('ul');
+      const links = [...list.querySelectorAll('a')];
+
+      // --- the blob, with a terracotta copy of the links inside ---
+      const layer = document.createElement('div');
+      layer.className = 'nav-blob-layer';
+      layer.setAttribute('aria-hidden', 'true');
+      const blob = document.createElement('div');
+      blob.className = 'nav-blob';
+      const inner = document.createElement('div');
+      inner.className = 'nav-blob-inner';
+      const copy = list.cloneNode(true);
+      copy.querySelectorAll('a').forEach((a) => { a.removeAttribute('href'); a.tabIndex = -1; });
+      const copyLinks = [...copy.querySelectorAll('a')];
+      inner.appendChild(copy);
+      blob.appendChild(inner);
+      layer.appendChild(blob);
+      nav.appendChild(layer);
+
+      const desktop = window.matchMedia('(hover: hover) and (pointer: fine)');
+      const calm = window.matchMedia('(prefers-reduced-motion: reduce)');
+      // --- feel of the blob: tweak these ---
+      const BLOB_W = 88, BLOB_H = 60;   // size at rest (px)
+      const FOLLOW = 0.09;              // how fast it follows: lower = lazier, more lava-like
+      const GROW = 0.045;               // how fast it grows out of nothing / shrinks away: lower = slower
+      const STRETCH = 0.7;              // how much it stretches out when the mouse moves fast
+      const WOBBLE = 9;                 // how much the outline keeps oozing (in %)
+
+      const pos = { x: 0, y: 0 }, target = { x: 0, y: 0 };
+      let visible = false, running = false, hideTimer;
+      let grow = 0, stretch = 0, dir = 1;
+      const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
+
+      const place = (t) => {
+        // speed = how far the blob lags behind the mouse; it stretches along the movement
+        const lag = target.x - pos.x;
+        stretch += (clamp(Math.abs(lag) / 70, 0, 1) - stretch) * 0.15;
+        if (Math.abs(lag) > 1) dir = Math.sign(lag);
+        const w = BLOB_W * (1 + STRETCH * stretch) * grow;
+        const h = BLOB_H * (1 - 0.3 * stretch) * grow;
+        const left = pos.x - w / 2, top = pos.y - h / 2;
+
+        // outline: slow lava wobble + a tail that drags behind the movement
+        const wob = (speed, phase) => (calm.matches ? 0 : WOBBLE * Math.sin(t * speed + phase));
+        const tail = 16 * stretch * dir;   // rounder at the back, more pointed at the front
+        const hx = [50 + tail + wob(1.3, 0), 50 - tail + wob(1.7, 2), 50 - tail + wob(1.1, 4), 50 + tail + wob(1.5, 1)];
+        const vy = [50 + wob(1.2, 3), 50 + wob(1.6, 5), 50 + wob(1.4, 1), 50 + wob(1.8, 2)];
+        const pct = (a) => a.map((v) => clamp(v, 18, 82).toFixed(1) + '%').join(' ');
+
+        blob.style.width = w + 'px';
+        blob.style.height = h + 'px';
+        blob.style.borderRadius = `${pct(hx)} / ${pct(vy)}`;
+        blob.style.transform = `translate(${left}px, ${top}px)`;
+        // move the copy the other way, so its letters line up exactly with the real ones
+        inner.style.transform = `translate(${-left}px, ${-top}px)`;
+        copy.scrollLeft = list.scrollLeft;
+      };
+      const tick = (now) => {
+        const follow = calm.matches ? 1 : FOLLOW;
+        pos.x += (target.x - pos.x) * follow;
+        pos.y += (target.y - pos.y) * follow;
+        grow += ((visible ? 1 : 0) - grow) * (calm.matches ? 1 : GROW);
+        place(now / 1000);
+        if (visible || grow > 0.01) requestAnimationFrame(tick);
+        else { grow = 0; place(now / 1000); running = false; }
+      };
+      const run = () => { if (!running) { running = true; requestAnimationFrame(tick); } };
+      const show = (jump) => {
+        if (jump && grow < 0.05) { pos.x = target.x; pos.y = target.y; }   // grow out of nothing right where you are
+        visible = true;
+        run();
+      };
+      const hide = () => { visible = false; };
+      const sizeInner = () => { inner.style.width = nav.clientWidth + 'px'; };
+      sizeInner();
+      window.addEventListener('resize', sizeInner);
+
+      // desktop: follow the mouse over the links
+      list.addEventListener('pointermove', (e) => {
+        if (e.pointerType !== 'mouse' || !desktop.matches) return;
+        const r = nav.getBoundingClientRect();
+        target.x = e.clientX - r.left;
+        target.y = e.clientY - r.top;
+        show(!visible);   // first touch: start under the mouse, then glide
+      });
+      list.addEventListener('pointerleave', (e) => { if (e.pointerType === 'mouse') hide(); });
+
+      // mobile: only on tap, the blob settles on the tapped link and fades out again
+      list.addEventListener('click', (e) => {
+        if (desktop.matches) return;
+        const a = e.target.closest('a');
+        if (!a) return;
+        const r = nav.getBoundingClientRect(), ar = a.getBoundingClientRect();
+        target.x = ar.left - r.left + ar.width / 2;
+        target.y = ar.top - r.top + ar.height / 2;
+        show(!visible);
+        clearTimeout(hideTimer);
+        hideTimer = setTimeout(hide, 1400);
+      });
+      list.addEventListener('scroll', place, { passive: true });   // links swiped sideways
+
+      // --- mobile: slim bar + full-screen menu ---
+      const bar = document.querySelector('.mobile-bar');
+      const barLabel = bar.querySelector('.mobile-bar-current');
+      const toggle = bar.querySelector('.mobile-bar-toggle');
+      const menu = document.getElementById('mobile-menu');
+      const closeBtn = menu.querySelector('.mobile-menu-close');
+      const menuList = list.cloneNode(true);
+      menu.querySelector('nav').appendChild(menuList);
+      const menuLinks = [...menuList.querySelectorAll('a')];
+      // the "&" in the menu gets its own span, so it can be made softer (see .menu-amp)
+      menuLinks.forEach((a) => { a.innerHTML = a.innerHTML.replace(/&amp;/g, '<span class="menu-amp">&amp;</span>'); });
+
+      const openMenu = () => {
+        menu.hidden = false;
+        toggle.setAttribute('aria-expanded', 'true');
+        document.body.style.overflow = 'hidden';   // the page behind doesn't scroll along
+        closeBtn.focus();
+      };
+      const closeMenu = (focusBack) => {
+        if (menu.hidden) return;
+        menu.hidden = true;
+        toggle.setAttribute('aria-expanded', 'false');
+        document.body.style.overflow = '';
+        if (focusBack) toggle.focus();
+      };
+      toggle.addEventListener('click', openMenu);
+      closeBtn.addEventListener('click', () => closeMenu(true));
+      menuLinks.forEach((a) => a.addEventListener('click', () => closeMenu(false)));   // then it scrolls to the section
+      document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeMenu(true); });
+      window.matchMedia('(min-width: 801px)').addEventListener('change', (e) => { if (e.matches) closeMenu(false); });
+
+      // the bar slides in once the stacked links have scrolled out of view
+      // desktop: the band starts tall and shrinks gradually as you scroll further down
+      const NAV_TALL = 76, NAV_SMALL = 52, SHRINK_OVER = 300;   // px; shrinks over the first 300px of scrolling past it
+      const hero = document.querySelector('.hero');
+      const wide = window.matchMedia('(min-width: 801px)');
+      const updateNavHeight = () => {
+        if (!wide.matches) { nav.style.removeProperty('--nav-height'); return; }
+        const past = window.scrollY - hero.offsetHeight;   // how far you scrolled beyond the intro
+        const p = Math.min(1, Math.max(0, past / SHRINK_OVER));
+        nav.style.setProperty('--nav-height', (NAV_TALL - (NAV_TALL - NAV_SMALL) * p).toFixed(1) + 'px');
+      };
+
+      const updateBar = () => {
+        bar.classList.toggle('is-visible', nav.getBoundingClientRect().bottom <= 0);
+      };
+
+      // --- highlight the current section (band, menu and the name in the bar) ---
+      const targets = links.map((a) => document.querySelector(a.getAttribute('href')));
+      const markActive = () => {
+        const line = window.innerHeight * 0.35;   // the section crossing this line counts as "current"
+        let current = null;
+        targets.forEach((section, i) => {
+          if (section && section.getBoundingClientRect().top <= line) current = i;
+        });
+        [links, copyLinks, menuLinks].forEach((set) => set.forEach((a, i) => {
+          if (i === current) a.setAttribute('aria-current', 'true');
+          else a.removeAttribute('aria-current');
+        }));
+        barLabel.textContent = current === null ? 'Tina Boeykens' : links[current].textContent;
+        updateBar();
+        updateNavHeight();
+      };
+      window.addEventListener('scroll', markActive, { passive: true });
+      window.addEventListener('resize', markActive);
+      markActive();
+    })();
+  </script>
 
   <!-- Carousel arrows: only shown when a row of cards overflows the screen -->
   <script>
