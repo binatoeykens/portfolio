@@ -12,3 +12,4 @@
   apply();
   calm.addEventListener('change', apply);
 })();
+        

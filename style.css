@@ -11,6 +11,7 @@
   --text-dark:  var(--rust);
   --text-light: var(--cream);
 
+  
   --font-heading: "Abril Fatface", Georgia, serif;
   --font-body: "Montserrat", Arial, sans-serif;
   --font-project-title: "DM Serif Display", Georgia, serif;   /* long titles on project pages: easier to read than Abril */
@@ -1108,4 +1109,25 @@ main > section { scroll-margin-top: var(--nav-height); }
 }
 @media (max-width: 800px) {
   .about-bio { margin-bottom: 40px; }
+}
+
+/* two tall phone mockups side by side, kept small on desktop */
+@media (min-width: 801px) {
+  .project-content .project-image-pair--small { max-width: 520px; }
+}
+
+/* the illustration in the Studies column, resting on the bottom edge of the About section */
+.about-studies .portrait { margin-top: 48px; }   /* mobile: a normal gap below the studies */
+
+@media (min-width: 801px) {
+  #about { position: relative; }
+  #about .about-studies .portrait {
+    position: absolute;
+    bottom: 0;
+    margin-top: 0;
+    /* left edge of the third column: page margin + 2 columns + 2 gaps
+       (container: max 1100px wide, 24px padding; columns: 3 with 48px gaps) */
+    left: calc((100% - min(100%, var(--max-width))) / 2 + 24px
+               + (min(100%, var(--max-width)) - 48px) * 2 / 3 + 32px);
+  }
 }
