@@ -1039,3 +1039,73 @@ main > section { scroll-margin-top: var(--nav-height); }
   }
   .card { flex-basis: 78%; }    /* leaves a good slice of the next card visible */
 }
+
+/* ============================================================
+   LAPTOP MOCKUP — a video playing inside a laptop (gemeente.html, oekraine.html)
+   The base rules work for a frame with a transparent screen (video behind it);
+   the numbers are the position of the screen inside the frame image.
+   The silver laptop below overrides them for laptop-frame-silver.webp.
+   ============================================================ */
+.device-laptop {
+  position: relative;
+  aspect-ratio: 2295 / 1464;   /* the frame image */
+}
+.project-cover .device-laptop video {
+  position: absolute;
+  left: 13.42%;
+  top: 4.03%;
+  width: 73.16%;
+  height: 62.77%;
+  object-fit: cover;
+  border-radius: 0;
+  background: #161616;         /* same dark as the page in the recording, while it loads */
+}
+.project-cover .device-laptop .device-frame {
+  position: relative;          /* on top of the video */
+  width: 100%;
+  height: auto;
+  border-radius: 0;
+  pointer-events: none;
+}
+
+/* small credit line under an image (e.g. stock mockups that ask for attribution) */
+.image-credit {
+  margin-top: 8px;
+  font-size: 11px;
+  text-align: right;
+  opacity: 0.9;
+}
+.image-credit a { text-decoration: underline; text-underline-offset: 2px; }
+
+/* silver laptop (laptop-frame-silver.webp): its screen isn't transparent,
+   so the video lies on top of the frame instead of behind it */
+.device-laptop--silver { aspect-ratio: 1859 / 1220; }
+.project-cover .device-laptop--silver video {
+  left: 10.812%;
+  top: 2.623%;
+  width: 78.591%;
+  height: 75.984%;
+  z-index: 1;
+}
+.project-cover .device-laptop--silver .device-frame { z-index: 0; }
+
+/* tall, narrow images in a project story: smaller on desktop, full width on mobile */
+@media (min-width: 801px) {
+  .project-content .project-image--narrow { max-width: 400px; }
+}
+
+/* CV download in About */
+.about-cv { margin: 0 0 48px; }
+.about-cv .button { display: inline-block; margin-top: 0; }
+
+/* short bio at the top of About */
+.about-bio {
+  max-width: 720px;
+  margin-bottom: 56px;
+  font-family: var(--font-project-title);
+  font-size: clamp(20px, 2.2vw, 26px);
+  line-height: 1.45;
+}
+@media (max-width: 800px) {
+  .about-bio { margin-bottom: 40px; }
+}

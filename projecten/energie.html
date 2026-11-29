@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculate how much energy and money you can save · Tina Boeykens</title>
+  <meta name="description" content="An interactive tool that calculates how much energy and money you can save with small changes at home.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=DM+Serif+Display&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../style.css">
+  <script src="../motion.js" defer></script>
+</head>
+<body class="project-page">
+
+  <!-- =========================================================
+       PROJECT DETAIL PAGE
+       Copy this file to make the next project page.
+       ========================================================= -->
+
+  <a class="project-back" href="../index.html#interactive">&larr; Back</a>
+
+  <!-- 1. TOP: title, short intro and the facts, with the cover image next to it (below it on mobile) -->
+  <header class="project-header section-light">
+    <div class="container project-header-grid">
+      <div class="project-header-text">
+        <h1 class="project-title"><span class="project-number" aria-hidden="true">06</span>Calculate how much energy and money you can save with small changes</h1>
+        <p class="project-lead">An interactive tool that shows readers what small changes at home save them, in energy and in euros.</p>
+
+        <dl class="project-facts">
+          <div><dt>Client</dt><dd>De Standaard</dd></div>
+          <div><dt>Role</dt><dd>Mockups &amp; Development</dd></div>
+          <div><dt>Year</dt><dd>2022</dd></div>
+          <div><dt>Live</dt><dd><a href="https://www.standaard.be/nieuws/bereken-zelf-hoeveel-energie-en-geld-u-kunt-besparen-door-kleine-ingrepen/49951916.html" target="_blank" rel="noopener">View project &rarr;</a></dd></div>
+        </dl>
+      </div>
+
+      <!-- 2. COVER IMAGE -->
+      <figure class="project-cover">
+        <img src="../assets/huis3.webp" alt="A cooking pot lined with insulating foil on a gas hob, next to a burning tea light, on a green background.">
+        <figcaption class="image-credit">Photo: Lara &amp; Alexander</figcaption>
+      </figure>
+    </div>
+  </header>
+
+  <!-- 3. THE STORY: text blocks and images, in any order -->
+  <main class="project-content container">
+
+    <section class="project-block">
+      <p>Original title: <em>Bereken zelf hoeveel energie en geld u kunt besparen door kleine ingrepen</em>. Readers pick the small changes they’re willing to make at home, and the tool calculates what each one saves them, in energy and in money.</p>
+      <p>I designed the mockups in Figma and then built the tool myself in HTML, CSS and JavaScript. Dries Desmet did the calculations behind it and Maxie Eckert wrote the texts. The tool even made it onto television: Maxie presented it on <em>De tafel van Gert</em>.</p>
+    </section>
+
+    <section class="project-block">
+      <h2>Your house as the overview</h2>
+      <p>Below the article, the tool takes the shape of a house. Every part of your energy bill gets its own tile, from heating and showering to the kitchen, laundry and lighting, with what you save on it. The total saving sits at the top, in the roof.</p>
+      <p>Nobody thinks about their energy bill in kilowatt-hours, but everyone knows their own house: the rooms, the habits, the shower that takes a bit too long. The house turns an abstract bill into something concrete, and it gives readers one fixed place to return to after every step.</p>
+    </section>
+
+    <!-- "narrow": tall phone screens, shown smaller on desktop -->
+    <figure class="project-image project-image--narrow">
+      <img src="../assets/energietool-landing.webp" alt="Mockup of the article on a phone: a photo of a light bulb, the headline, the intro and below it the house-shaped tool with a total saving of 920 euros." loading="lazy">
+      <figcaption>Mockup of the article with the tool, with sample figures</figcaption>
+    </figure>
+
+    <section class="project-block">
+      <p>Tiles where you haven’t saved anything yet turn grey. That shows your progress and, at the same time, quietly invites you to look further: there’s still something to gain here.</p>
+    </section>
+
+    <figure class="project-image project-image--narrow">
+      <img src="../assets/energietool-house.webp" alt="The house with six tiles: heating, kitchen and laundry show their savings in green, showering and lighting are greyed out at 0 euros." loading="lazy">
+      <figcaption>Mockup with sample figures</figcaption>
+    </figure>
+
+    <section class="project-block">
+      <h2>Small changes, one switch at a time</h2>
+      <p>Tap a tile and you get the changes for that part of the house, each with its own switch. Turn one on and a few short questions appear, so the saving is calculated for your own situation, and the amount updates right away. Some parts start with your current situation, like how you heat your water or which shower head you have.</p>
+      <p>Readers never face one long form: they only see the questions that matter for the changes they picked. A switch is the smallest possible step, on or off, no commitment, and because the amount changes instantly, every switch is an invitation to try the next one. Starting from your own situation makes the figures believable.</p>
+    </section>
+
+    <div class="project-image-pair">
+      <figure class="project-image">
+        <img src="../assets/energietool-kitchen.webp" alt="Detail screen for the kitchen: switches for the eco mode of the dishwasher, boiling water with a kettle, lids on the pots and switching off a second fridge, with a saving of 50 euros." loading="lazy">
+        <figcaption>The kitchen</figcaption>
+      </figure>
+      <figure class="project-image">
+        <img src="../assets/energietool-shower.webp" alt="Detail screen for the shower: questions about your current situation, switches for shorter showers and a different shower head, and a box with tips." loading="lazy">
+        <figcaption>The shower</figcaption>
+      </figure>
+    </div>
+
+    <section class="project-block">
+      <h2>Deceptively simple</h2>
+      <p>The hardest part was the development. Behind every switch and every question sit calculations, and behind those a web of conditions: one choice changes what the next question means, and the savings have to add up correctly across the whole house. Making all of that work, while the tool still looks effortless to use, was the real challenge. If it feels simple, all that complexity is doing its job.</p>
+    </section>
+
+    <!-- 4. CREDITS: tools and team -->
+    <div class="project-credits">
+      <section class="project-credits-box">
+        <h2>Made with</h2>
+        <ul class="project-tags">
+          <li>Figma</li>
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+        </ul>
+      </section>
+
+      <section class="project-credits-box">
+        <h2>Made by</h2>
+        <dl class="project-team">
+          <div><dt>Tina Boeykens</dt><dd>Mockups &amp; development</dd></div>
+          <div><dt>Dries Desmet</dt><dd>Calculations</dd></div>
+          <div><dt>Maxie Eckert</dt><dd>Text</dd></div>
+          <div><dt>Lara &amp; Alexander</dt><dd>Photography</dd></div>
+          <div><dt>Jonas Swolfs</dt><dd>Animations</dd></div>
+        </dl>
+      </section>
+    </div>
+
+  </main>
+
+  <!-- 4. BOTTOM: back to the overview -->
+  <nav class="project-nav section-dark">
+    <a class="button" href="../index.html#interactive">&larr; All projects</a>
+  </nav>
+
+</body>
+</html>

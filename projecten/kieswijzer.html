@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kieswijzer 2024 · Tina Boeykens</title>
+  <meta name="description" content="Design of an interactive voting guide for the 2024 elections, from first explorations to the final screens.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=DM+Serif+Display&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../style.css">
+  <script src="../motion.js" defer></script>
+</head>
+<body class="project-page">
+
+  <!-- =========================================================
+       PROJECT DETAIL PAGE
+       Copy this file to make the next project page.
+       ========================================================= -->
+
+  <a class="project-back" href="../index.html#branding">&larr; Back</a>
+
+  <!-- 1. TOP: title, short intro and the facts, with the cover image next to it (below it on mobile) -->
+  <header class="project-header section-light">
+    <div class="container project-header-grid">
+      <div class="project-header-text">
+        <h1 class="project-title"><span class="project-number" aria-hidden="true">06</span>Kieswijzer 2024</h1>
+        <p class="project-lead">Design of an interactive voting guide for the 2024 elections, from first explorations to the final screens.</p>
+
+        <dl class="project-facts">
+          <div><dt>Client</dt><dd>De Standaard</dd></div>
+          <div><dt>Role</dt><dd>Design</dd></div>
+          <div><dt>Year</dt><dd>2024</dd></div>
+        </dl>
+      </div>
+
+      <!-- 2. COVER IMAGE: the three final screens -->
+      <figure class="project-cover">
+        <img src="../assets/kieswijzer-cover.webp" alt="The three final screens of the voting guide: choosing your parties, the results per theme with an illustration, and the filter panel.">
+      </figure>
+    </div>
+  </header>
+
+  <!-- 3. THE STORY: text blocks and images, in any order -->
+  <main class="project-content container">
+
+    <section class="project-block">
+      <p>Readers pick the parties and themes they care about, and the voting guide shows them, theme by theme, where each party stands on a series of statements: agree or disagree, with the party’s own explanation.</p>
+    </section>
+
+    <section class="project-block">
+      <h2>First explorations</h2>
+      <p>I started with a simple wireframe: party checkboxes and the themes as an accordion. A second version became more visual, with photo tiles for the themes and photos of politicians for the parties.</p>
+      <p>In the end I dropped those photos. Faces trigger emotions and personal preferences, and some politicians are far more recognisable than others. For a voting guide from a news outlet, neutrality comes first, and party logos are more objective.</p>
+    </section>
+
+    <div class="project-image-pair">
+      <figure class="project-image">
+        <img src="../assets/kieswijzer-v1.webp" alt="Version 1: a wireframe with party checkboxes, themes as an accordion and the agree and disagree answers in green and red." loading="lazy">
+        <figcaption>Version 1</figcaption>
+      </figure>
+      <figure class="project-image">
+        <img src="../assets/kieswijzer-v2.webp" alt="Version 2: photo tiles to choose themes and parties, and result cards with a coloured or photographic header." loading="lazy">
+        <figcaption>Version 2</figcaption>
+      </figure>
+    </div>
+
+    <section class="project-block">
+      <h2>Choosing your parties</h2>
+      <p>On the start screen, readers pick the parties they want to compare. I tested the logos in grey and in full colour on tinted tiles.</p>
+      <p>Grey won. In colour, some logos shout louder than others, and no party should look more prominent than the rest. Grey also calms down a grid of thirteen logos, and it frees up colour for something more useful: feedback. A selected party lights up in its own colour, so you see at a glance what you’ve chosen.</p>
+    </section>
+
+    <figure class="project-image">
+      <img src="../assets/kieswijzer-start-options.webp" alt="Design options for the start screen: the party logos in grey, the logos in colour on tinted tiles, and two layout tests." loading="lazy">
+      <figcaption>Options for the start screen. The pink square marks the version that was chosen.</figcaption>
+    </figure>
+
+    <section class="project-block">
+      <h2>The results</h2>
+      <p>For the results, I explored five ways to present a theme, from a coloured header bar to an illustration above the statements.</p>
+      <p>The illustration with a large, centred title gives the clearest hierarchy: while scrolling, you always know which theme you’re in. Coloured header bars would also compete with the green and red of the “agree” and “disagree” labels, which carry the actual meaning. And an illustration per theme brings some warmth to what is, let’s face it, rather dry content.</p>
+    </section>
+
+    <figure class="project-image">
+      <img src="../assets/kieswijzer-results-options.webp" alt="Five design options for the results per theme, from coloured headers to a large illustration above the title." loading="lazy">
+      <figcaption>Options for the results. The pink square marks the version that was chosen.</figcaption>
+    </figure>
+
+    <section class="project-block">
+      <p>Then the colour of the illustrations. Blue, yellow and green are strongly tied to political parties, so illustrations in those colours could suggest a link that isn’t there. Pink and red match the red of the “Verkiezingen 2024” logo, and using one palette for every theme keeps the whole tool calm and consistent.</p>
+    </section>
+
+    <figure class="project-image">
+      <img src="../assets/kieswijzer-colour-test.webp" alt="Colour test of the illustrations for the themes Education and State reform, in pink, blue, yellow and green combinations." loading="lazy">
+      <figcaption>Colour test of the illustrations. The pink square marks the version that was chosen.</figcaption>
+    </figure>
+
+    <section class="project-block">
+      <h2>Filters</h2>
+      <p>A filter panel lets readers narrow the results down by theme and by party.</p>
+      <p>I went with checkmarks instead of filled squares: a filled square can read as “on” or as “unavailable”, a checkmark can only mean “selected”. Divider lines turn every option into a clear row that’s easy to scan and to tap on a phone. And the black labels for “themes” and “parties” match the filter button, so the panel feels like one system.</p>
+    </section>
+
+    <!-- "narrow": a tall image, shown smaller on desktop so it doesn't tower over the others -->
+    <figure class="project-image project-image--narrow">
+      <img src="../assets/kieswijzer-filters-options.webp" alt="Two design options for the filter panel, with themes and parties as checkbox lists." loading="lazy">
+      <figcaption>Options for the filter panel. The pink square marks the version that was chosen.</figcaption>
+    </figure>
+
+    <!-- 4. CREDITS: tools and team -->
+    <div class="project-credits">
+      <section class="project-credits-box">
+        <h2>Made with</h2>
+        <ul class="project-tags">
+          <li>Figma</li>
+        </ul>
+      </section>
+
+      <section class="project-credits-box">
+        <h2>Made by</h2>
+        <dl class="project-team">
+          <div><dt>Tina Boeykens</dt><dd>Design</dd></div>
+        </dl>
+      </section>
+    </div>
+
+  </main>
+
+  <!-- 4. BOTTOM: back to the overview -->
+  <nav class="project-nav section-dark">
+    <a class="button" href="../index.html#branding">&larr; All projects</a>
+  </nav>
+
+</body>
+</html>

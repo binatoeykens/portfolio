@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>What state will your mayor leave your municipality in? · Tina Boeykens</title>
-  <meta name="description" content="Three hundred dynamic municipality profiles generated from a single template.">
+  <meta name="description" content="One design for 300 municipality profiles: black and white for coherence, bright colours for the numbers that matter.">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,28 +19,33 @@
   <!-- =========================================================
        PROJECT DETAIL PAGE
        Copy this file to make the next project page.
-       Everything between [ ] is still to be filled in.
        ========================================================= -->
 
-  <a class="project-back" href="../index.html#interactive">&larr; Back</a>
+  <a class="project-back" href="../index.html#branding">&larr; Back</a>
 
   <!-- 1. TOP: title, short intro and the facts, with the cover image next to it (below it on mobile) -->
   <header class="project-header section-light">
     <div class="container project-header-grid">
       <div class="project-header-text">
-        <h1 class="project-title"><span class="project-number" aria-hidden="true">01</span>What state will your mayor leave your municipality in?</h1>
-        <p class="project-lead">Three hundred dynamic municipality profiles generated from a single template.</p>
+        <h1 class="project-title"><span class="project-number" aria-hidden="true">02</span>What state will your mayor leave your municipality in?</h1>
+        <p class="project-lead">One design for 300 municipality profiles: black and white for coherence, bright colours for the numbers that matter.</p>
 
         <dl class="project-facts">
           <div><dt>Client</dt><dd>De Standaard</dd></div>
-          <div><dt>Role</dt><dd>Text &amp; Production</dd></div>
+          <div><dt>Role</dt><dd>Prototype &amp; Production</dd></div>
           <div><dt>Year</dt><dd>2024</dd></div>
         </dl>
       </div>
 
       <!-- 2. COVER IMAGE -->
+      <!-- the screen recording plays inside a laptop -->
       <figure class="project-cover">
-        <video src="../assets/gemeente-scroll.webm" poster="../assets/gemeente.webp" autoplay muted loop playsinline aria-label="Scrolling through a municipality profile."></video>
+        <!-- silver laptop: the video lies on top of its (grey) screen -->
+        <div class="device-laptop device-laptop--silver">
+          <video src="../assets/gemeente-laptop-silver.webm" poster="../assets/gemeente-laptop-silver-poster.webp" autoplay muted loop playsinline aria-label="Scrolling through a municipality profile on a laptop."></video>
+          <img class="device-frame" src="../assets/laptop-frame-silver.webp" alt="" aria-hidden="true">
+        </div>
+        <figcaption class="image-credit">Laptop mockup: <a href="https://www.vecteezy.com/free-png/laptop-mockup" target="_blank" rel="noopener">Laptop Mockup PNGs by Vecteezy</a></figcaption>
       </figure>
     </div>
   </header>
@@ -49,37 +54,49 @@
   <main class="project-content container">
 
     <section class="project-block">
-      <p>We set to work with data from the Flemish Gemeente- en Stadsmonitor (Municipal and City Monitor): one template for 300 unique municipality profiles.</p>
-    </section>
-
-    <section class="project-block">
-      <p>Each report shows the mayor, statistics, a custom map, a photo gallery and comparison charts, all tailored to the municipality you're in. A coastal town like Blankenberge gets different comparison groups than a regional city like Ghent.</p>
+      <p>We set to work with data from the Flemish Gemeente- en Stadsmonitor (Municipal and City Monitor): one template for 300 unique municipality profiles. Each report shows the mayor, statistics, a custom map, a photo gallery and comparison charts, all tailored to the municipality you’re in. A coastal town like Blankenberge gets different comparison groups than a regional city like Ghent.</p>
     </section>
 
     <figure class="project-image">
       <img src="../assets/gemeente2.webp" alt="Opening of the Puurs-Sint-Amands profile: a map of the municipality, the headline and the intro." loading="lazy">
     </figure>
 
-    <!-- two images side by side -->
-    <div class="project-image-pair">
-      <figure class="project-image">
-        <img src="../assets/gemeente3.webp" alt="Photo gallery of black-and-white pictures of buildings in Puurs-Sint-Amands." loading="lazy">
-      </figure>
-      <figure class="project-image">
-        <img src="../assets/gemeente5.webp" alt="Blocks showing the share of offences by type: theft and extortion, property damage, physical violence and drugs." loading="lazy">
-      </figure>
-    </div>
+    <section class="project-block">
+      <h2>Designing for 300 municipalities at once</h2>
+      <p>The biggest design challenge wasn’t a single page, but making 300 of them feel like one whole. The photos we could find for each municipality were scattered: different sources, different quality, different colours and styles. A grand panorama for one town, a grey snapshot for the next. That mix, and the coherence we wanted despite it, shaped the entire design.</p>
+    </section>
 
     <section class="project-block">
-      <p>The conditional text generation was the most challenging part: for each municipality, picking the right trend, comparison group and context from data in Google Sheets. An interactive D3 choropleth shows house prices, and comparison bars score the municipality on road safety, crime and ageing. The photos and image galleries were gathered with scrapers from our own and public sources, and the whole thing is built in Svelte.</p>
+      <h2>Black and white for coherence</h2>
+      <p>I decided to turn every photo black and white. Our art director chose the filter, and Andy Stevens automated the entire process. That simple choice levels out the differences between sources: a professional shot and an amateur picture suddenly belong to the same series, and every municipality gets the same calm, dignified backdrop.</p>
+    </section>
+
+    <!-- "narrow": a tall phone screenshot, shown smaller on desktop -->
+    <figure class="project-image project-image--narrow">
+      <img src="../assets/gemeente3.webp" alt="Photo gallery of black-and-white pictures of buildings in Puurs-Sint-Amands." loading="lazy">
+    </figure>
+
+    <section class="project-block">
+      <h2>Colour only for the numbers</h2>
+      <p>With the photos in black and white, colour was free for one job: the data. The key figures and the comparison blocks are set in bright colours, so they jump off the page. Whatever municipality you open, your eye goes straight to the numbers that tell its story. And since the black and white felt quite moody, the vivid colours also brighten up the overall look.</p>
+      <p>The result has a look of its own, driven by the material rather than by the newspaper’s house style.</p>
+    </section>
+
+    <figure class="project-image">
+      <img src="../assets/gemeente4.webp" alt="Black-and-white photo of the bridge over the canal with the figure 39% in bright yellow and the headline 'Fier op uw gemeente' (Proud of your municipality)." loading="lazy">
+    </figure>
+
+    <figure class="project-image project-image--narrow">
+      <img src="../assets/gemeente5.webp" alt="Brightly coloured blocks showing the share of offences by type: theft and extortion, property damage, physical violence and drugs." loading="lazy">
+    </figure>
+
+    <section class="project-block">
+      <h2>From prototype to 300 profiles</h2>
+      <p>Next to the prototype, I mainly built the CSS animations and the interactive D3 choropleth that shows house prices, and together with Andy Stevens I wrote the code for the conditional texts. Andy took on the most challenging part: for each municipality, picking the right trend, comparison group and context from the data in Google Sheets. He also gathered the photos and image galleries with scrapers from our own and public sources. Comparison bars score each municipality on road safety, crime and ageing, and Joppe Rabijns built the whole thing in Svelte.</p>
     </section>
 
     <figure class="project-image">
       <img src="../assets/gemeente6.webp" alt="Interactive map of West Flanders with the median house price per municipality, Blankenberge highlighted." loading="lazy">
-    </figure>
-
-    <figure class="project-image">
-      <img src="../assets/gemeente4.webp" alt="Black-and-white photo of the bridge over the canal with the figure 39% and the headline 'Fier op uw gemeente' (Proud of your municipality)." loading="lazy">
     </figure>
 
     <!-- 4. CREDITS: tools and team -->
@@ -99,7 +116,7 @@
         <dl class="project-team">
           <div><dt>Jeroen Struys</dt><dd>Text</dd></div>
           <div><dt>Andy Stevens</dt><dd>Text &amp; production</dd></div>
-          <div><dt>Tina Boeykens</dt><dd>Text &amp; production</dd></div>
+          <div><dt>Tina Boeykens</dt><dd>Prototype &amp; production</dd></div>
           <div><dt>Joppe Rabijns</dt><dd>Production</dd></div>
         </dl>
       </section>
@@ -109,7 +126,7 @@
 
   <!-- 4. BOTTOM: back to the overview -->
   <nav class="project-nav section-dark">
-    <a class="button" href="../index.html#interactive">&larr; All projects</a>
+    <a class="button" href="../index.html#branding">&larr; All projects</a>
   </nav>
 
 </body>
