@@ -1131,3 +1131,27 @@ main > section { scroll-margin-top: var(--nav-height); }
                + (min(100%, var(--max-width)) - 48px) * 2 / 3 + 32px);
   }
 }
+
+/* mobile: the stacked links in two columns, half the height of a single list */
+@media (max-width: 800px) {
+  .site-nav ul {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 16px;
+    padding: 8px 24px;
+  }
+  .site-nav li + li { border-top: 0; }
+  .site-nav li:nth-child(n + 3) { border-top: 1px solid rgba(252, 245, 235, 0.2); }   /* a line between the rows */
+  .site-nav a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: auto;
+    min-height: 48px;              /* still comfortable to tap */
+    padding: 6px 4px;
+    line-height: 1.3;
+    white-space: normal;           /* long names wrap onto two lines */
+    font-size: 11px;
+    letter-spacing: 0.1em;
+  }
+}
